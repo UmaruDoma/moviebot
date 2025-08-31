@@ -1,0 +1,1 @@
+D:\Biene\MovieBot\installation\moviebot\xampp\htdocs\mb/ffmpeg/bin/ffmpeg -i D:\Biene\MovieBot\installation\Testdaten\nimmlils/Der_Tag_an_dem_das_Oel_versiegt_2012-06-21_1910_156476.avi -vframes 1 -ss 600 D:\Biene\MovieBot\installation\moviebot\xampp\htdocs\mb/images/12.png
